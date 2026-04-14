@@ -1,36 +1,97 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# SmartBite AI — Hackathon MVP
 
-## Getting Started
+SmartBite AI is a real-time food decision assistant that helps users make healthier eating choices instantly through an interactive, mobile-first web experience.
 
-First, run the development server:
+## 🚀 Features
+
+- **Live Camera Scanner**: Real-time camera feed with a premium scanning overlay and simulated AI analysis.
+- **Manual Selection**: fallback grid for manual food selection.
+- **Smart Evaluation**: Instant analysis of food items (e.g., Burger, Pizza, Salad) with health risk assessment.
+- **Healthy Alternatives**: Suggests smarter food choices with clear nutritional benefits.
+- **Eating Insights**: Tracks decision patterns (Healthy vs. Unhealthy) and provides behavioral feedback.
+- **Premium UI**: Clean, modern design with glassmorphism, smooth transitions, and high-fidelity food photography.
+
+## 🛠️ Tech Stack
+
+- **Framework**: Next.js 15+ (App Router)
+- **Styling**: Tailwind CSS 4+
+- **Icons**: Lucide React
+- **Persistence**: Browser `localStorage`
+- **Deployment Ready**: Optimized for Google Cloud
+
+---
+
+## 💻 Getting Started
+
+### Prerequisites
+
+- Node.js 20+
+- npm
+
+### Installation
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/AdityaP116/SmartBite-AI.git
+   cd SmartBite-AI
+   ```
+
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
+
+3. Run the development server:
+   ```bash
+   npm run dev
+   ```
+
+4. Open [http://localhost:3000](http://localhost:3000) in your browser.
+
+---
+
+## ☁️ Deployment to Google Cloud (Cloud Run)
+
+This project is optimized for deployment on **Google Cloud Run** using Docker.
+
+### 1. Prerequisites
+- [Google Cloud SDK](https://cloud.google.com/sdk/docs/install) installed and initialized.
+- A Google Cloud Project with the **Cloud Run** and **Artifact Registry** APIs enabled.
+
+### 2. Deployment Steps
+
+#### Step 1: Create a Dockerfile
+(One is provided in the root of this project).
+
+#### Step 2: Build and Push to Artifact Registry
+Replace `[PROJECT_ID]` with your Google Cloud Project ID and `[REGION]` with your preferred region (e.g., `us-central1`).
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+# Build the image
+docker build -t gcr.io/[PROJECT_ID]/smartbite-ai .
+
+# Push to Google Container Registry
+docker push gcr.io/[PROJECT_ID]/smartbite-ai
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+#### Step 3: Deploy to Cloud Run
+```bash
+gcloud run deploy smartbite-ai \
+  --image gcr.io/[PROJECT_ID]/smartbite-ai \
+  --platform managed \
+  --region [REGION] \
+  --allow-unauthenticated
+)
+```
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### 3. CI/CD with GitHub Actions
+You can also automate deployment using GitHub Actions. Simply add the `Cloud Run Deploy` action to your workflow to deploy on every push to `main`.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## 📄 License
 
-To learn more about Next.js, take a look at the following resources:
+This project is licensed under the MIT License.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 🤝 Contributing
+Contributions are welcome! Feel free to open an issue or submit a pull request.
