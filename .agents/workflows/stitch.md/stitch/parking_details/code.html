@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ParkFlow - Parking Detail</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-primary": "#ffffff",
+                    "on-error": "#ffffff",
+                    "surface-bright": "#f7f9ff",
+                    "secondary-container": "#a0f399",
+                    "surface-container-low": "#edf4ff",
+                    "secondary": "#1b6d24",
+                    "inverse-surface": "#29313a",
+                    "surface-container-high": "#e1e9f4",
+                    "on-primary-fixed": "#001945",
+                    "surface-container": "#e7eefa",
+                    "on-secondary-container": "#217128",
+                    "on-secondary-fixed-variant": "#005312",
+                    "primary": "#003178",
+                    "surface-variant": "#dbe3ef",
+                    "surface-container-lowest": "#ffffff",
+                    "tertiary-fixed-dim": "#91d78a",
+                    "on-secondary-fixed": "#002204",
+                    "background": "#f7f9ff",
+                    "on-tertiary": "#ffffff",
+                    "tertiary-fixed": "#acf4a4",
+                    "on-primary-container": "#a1bbff",
+                    "on-primary-fixed-variant": "#00429c",
+                    "surface-tint": "#2b5bb5",
+                    "on-tertiary-fixed-variant": "#0c5216",
+                    "primary-fixed": "#d9e2ff",
+                    "on-secondary": "#ffffff",
+                    "surface": "#f7f9ff",
+                    "error-container": "#ffdad6",
+                    "surface-container-highest": "#dbe3ef",
+                    "secondary-fixed": "#a3f69c",
+                    "on-error-container": "#93000a",
+                    "on-surface-variant": "#434652",
+                    "primary-fixed-dim": "#b0c6ff",
+                    "on-tertiary-container": "#88cd81",
+                    "inverse-on-surface": "#e9f1fd",
+                    "tertiary-container": "#14581b",
+                    "on-tertiary-fixed": "#002203",
+                    "on-background": "#141c24",
+                    "inverse-primary": "#b0c6ff",
+                    "secondary-fixed-dim": "#88d982",
+                    "primary-container": "#0d47a1",
+                    "outline": "#737783",
+                    "surface-dim": "#d3dbe6",
+                    "error": "#ba1a1a",
+                    "outline-variant": "#c3c6d4",
+                    "on-surface": "#141c24",
+                    "tertiary": "#003f0b"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Inter"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-panel {
+            background: rgba(219, 227, 239, 0.7);
+            backdrop-filter: blur(12px);
+        }
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface min-h-screen pb-32">
+<!-- Top AppBar (JSON Shell) -->
+<header class="bg-[#f7f9ff] dark:bg-slate-950 w-full top-0 px-6 py-4 fixed z-50">
+<div class="flex justify-between items-center w-full max-w-7xl mx-auto">
+<div class="flex items-center gap-4">
+<button class="text-[#003178] dark:text-blue-400 active:scale-95 duration-200">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h1 class="font-['Inter'] tracking-tighter text-2xl font-bold text-[#003178] dark:text-blue-400">ParkFlow</h1>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-[#434652]">share</span>
+<div class="w-10 h-10 rounded-full bg-surface-container-high overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="close-up portrait of a professional man in his 30s with a clean haircut and neutral expression, studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAjisnkMx_yAaDsysR4uxyrIkNmkUKFX9vMpg8wzZ2BXLCmAj4w1YIRe3EWyxvVkY3Ah_uFd6ZLkdN87a6YmUvNztRs0922vO0JTwWDM_5JezWrOiI6vFSNunWM53ArylaYd9_yd88G2u-7wcoA4WGqenDNQf9k0wKkLT2WXJXW5BUjOg0sIr6KYVFQVnOtIN52mushg__-i3TAuDN9E7hE4hyWSVKxMDeMDCHMZBeDNw8cpNGgNodV3LEZILqisXOrBg77Ak-bRGUs"/>
+</div>
+</div>
+</div>
+</header>
+<main class="pt-20 max-w-7xl mx-auto">
+<!-- Hero Image Section -->
+<section class="relative w-full h-[353px] md:h-[442px] overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="ultra-modern underground luxury parking garage with sleek concrete floors, bright architectural LED lighting, and premium vehicles" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBI0NZaeOHpL9rX0qSEfqlv33pNaMnzH1cEn0cDhstpDnm4WJe7JzcTRd7Uxa_yCMS8MLfBQ-KMxY0AxMeMqfUetZBE65_2vqZkxIx-noIJGdEE_5VrZJhJnE46mHg3x6UjndM5LYXtnvLEVW5iq_GIXgwM8KpBHpU-X8ElxBjVkba6_v-ADWAEZpvbGAKe80UUM4ii5Lkeb2KLhPqqMe2UN7dgO46K905wPgINEDxjQmRIF_20SsZxeMGqMkoSgyGYD-imlI0OnhB8"/>
+<div class="absolute bottom-0 left-0 right-0 p-8 bg-gradient-to-t from-on-surface/60 to-transparent">
+<div class="flex justify-between items-end">
+<div>
+<span class="bg-secondary-container text-on-secondary-container px-3 py-1 rounded-full text-[10px] font-bold tracking-widest uppercase mb-2 inline-block">Available Now</span>
+<h2 class="text-white text-3xl md:text-5xl font-extrabold tracking-tighter">Grand Central Plaza B2</h2>
+<p class="text-white/80 body-lg">122 West 42nd Street, New York</p>
+</div>
+<div class="bg-surface-container-lowest p-4 rounded-xl shadow-xl text-center hidden md:block">
+<p class="text-primary font-bold text-2xl">$8.50</p>
+<p class="text-on-surface-variant text-[10px] uppercase font-bold tracking-wider">Per Hour</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Content Bento Grid -->
+<div class="px-6 py-8 grid grid-cols-1 md:grid-cols-12 gap-8">
+<!-- Instructions Column -->
+<div class="md:col-span-7 space-y-8">
+<section>
+<h3 class="text-primary font-bold headline-lg mb-6 tracking-tight">Access Instructions</h3>
+<div class="grid grid-cols-1 gap-4">
+<div class="bg-surface-container-low p-6 rounded-xl flex items-start gap-6">
+<div class="bg-primary-container p-3 rounded-lg text-white">
+<span class="material-symbols-outlined">sensor_window</span>
+</div>
+<div>
+<p class="font-bold text-on-surface">Digital Entry</p>
+<p class="text-on-surface-variant body-md">The gate will open automatically via Bluetooth. Ensure your ParkFlow app is open when approaching the barrier.</p>
+</div>
+</div>
+<div class="bg-surface-container-low p-6 rounded-xl flex items-start gap-6">
+<div class="bg-secondary text-white p-3 rounded-lg">
+<span class="material-symbols-outlined">directions_car</span>
+</div>
+<div>
+<p class="font-bold text-on-surface">Reserved Stalls</p>
+<p class="text-on-surface-variant body-md">Head to Level B2, Section Green. Follow the LED indicators on the ceiling to your assigned stall number (B2-405).</p>
+</div>
+</div>
+</div>
+</section>
+<section>
+<div class="flex justify-between items-center mb-6">
+<h3 class="text-primary font-bold headline-lg tracking-tight">Availability Trends</h3>
+<div class="flex gap-2">
+<span class="w-3 h-3 rounded-full bg-secondary"></span>
+<span class="text-[10px] font-bold uppercase tracking-widest text-on-surface-variant">Real-time</span>
+</div>
+</div>
+<div class="bg-surface-container-high p-8 rounded-xl h-64 flex items-end justify-between gap-2">
+<!-- Simple bar graph visual -->
+<div class="flex-1 bg-primary/20 h-[30%] rounded-t-sm relative group">
+<div class="absolute -top-6 left-1/2 -translate-x-1/2 text-[10px] font-bold hidden group-hover:block">08:00</div>
+</div>
+<div class="flex-1 bg-primary/30 h-[45%] rounded-t-sm"></div>
+<div class="flex-1 bg-primary/60 h-[75%] rounded-t-sm"></div>
+<div class="flex-1 bg-primary h-[95%] rounded-t-sm"></div>
+<div class="flex-1 bg-primary/80 h-[80%] rounded-t-sm"></div>
+<div class="flex-1 bg-primary/40 h-[50%] rounded-t-sm"></div>
+<div class="flex-1 bg-primary/20 h-[35%] rounded-t-sm"></div>
+<div class="flex-1 bg-primary/30 h-[40%] rounded-t-sm"></div>
+<div class="flex-1 bg-primary/60 h-[70%] rounded-t-sm"></div>
+<div class="flex-1 bg-primary/90 h-[90%] rounded-t-sm"></div>
+<div class="flex-1 bg-primary/50 h-[60%] rounded-t-sm"></div>
+<div class="flex-1 bg-primary/20 h-[25%] rounded-t-sm"></div>
+</div>
+<div class="flex justify-between mt-2 px-2 text-[10px] font-bold text-on-surface-variant uppercase tracking-widest">
+<span>8 AM</span>
+<span>12 PM</span>
+<span>4 PM</span>
+<span>8 PM</span>
+</div>
+</section>
+</div>
+<!-- Reviews & Rating Column -->
+<div class="md:col-span-5 space-y-8">
+<section class="bg-surface-container p-8 rounded-xl">
+<div class="flex items-center justify-between mb-8">
+<div>
+<p class="text-5xl font-black text-primary tracking-tighter">4.9</p>
+<div class="flex text-secondary mt-1">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+</div>
+<div class="text-right">
+<p class="text-on-surface font-bold">1.2k Reviews</p>
+<p class="text-on-surface-variant label-sm uppercase tracking-widest">Highly Rated</p>
+</div>
+</div>
+<div class="space-y-6">
+<div class="bg-surface-container-lowest p-6 rounded-lg shadow-sm">
+<div class="flex justify-between items-center mb-2">
+<p class="font-bold text-on-surface">Marcus T.</p>
+<span class="text-[10px] text-on-surface-variant font-bold uppercase tracking-widest">2 days ago</span>
+</div>
+<p class="text-on-surface-variant body-sm italic">"The automated entry is a game changer. No more fumbling for tickets or cards. Very clean and well-lit garage."</p>
+</div>
+<div class="bg-surface-container-lowest p-6 rounded-lg shadow-sm">
+<div class="flex justify-between items-center mb-2">
+<p class="font-bold text-on-surface">Sarah Jenkins</p>
+<span class="text-[10px] text-on-surface-variant font-bold uppercase tracking-widest">1 week ago</span>
+</div>
+<p class="text-on-surface-variant body-sm italic">"Perfect location for the theater district. The spaces are wider than average, which I appreciate for my SUV."</p>
+</div>
+</div>
+<button class="w-full mt-6 py-3 text-primary font-bold label-md tracking-widest uppercase hover:bg-surface-container-high transition-colors rounded-lg">
+                        See All Reviews
+                    </button>
+</section>
+<div class="rounded-xl overflow-hidden h-48 relative">
+<img class="w-full h-full object-cover" data-alt="minimalist clean map view showing city blocks and a prominent blue location pin" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDrX92xyf6QS3Hq7gfA-md0qSrISdT38aoidR1xBXXwQAyo6G0O3NEjBpXyHrWmsgxJoEIHiR93cSx0tM8jGe0Djlywtr7gpMyB1zIdhPsfWyepZ21-eoZMOJHi_l8XBlA0mVSXW6uigJCfMKRvpP7Nw12NwUF1cWt2tr3gE3xbWZnLWfs006VxHEOjhWAWd9t-H2aZ0lx--78d8ryLFnvnDXTbAxTqklOMva79lnrIRsBrSwIfwIGtLok4-JsSnbQ4Ya7LGfySTZFD"/>
+<div class="absolute inset-0 bg-primary/10"></div>
+<div class="absolute bottom-4 left-4 right-4 glass-panel p-4 rounded-lg flex items-center justify-between">
+<p class="text-on-primary-fixed font-bold text-sm">0.2 miles away</p>
+<span class="material-symbols-outlined text-primary">near_me</span>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Fixed Bottom Actions -->
+<div class="fixed bottom-0 left-0 w-full bg-white/80 backdrop-blur-xl border-t border-surface-variant/30 p-6 z-50">
+<div class="max-w-7xl mx-auto flex gap-4">
+<button class="flex-1 flex items-center justify-center gap-2 border-2 border-primary text-primary font-bold py-4 rounded-xl hover:bg-primary/5 transition-all active:scale-95">
+<span class="material-symbols-outlined">navigation</span>
+<span class="uppercase tracking-widest text-[12px]">Navigate</span>
+</button>
+<button class="flex-[2] bg-primary text-white font-bold py-4 rounded-xl shadow-lg shadow-primary/20 hover:bg-primary-container transition-all active:scale-95 flex items-center justify-center gap-2">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">bolt</span>
+<span class="uppercase tracking-widest text-[12px]">Reserve Now • $8.50</span>
+</button>
+</div>
+</div>
+<!-- Navigation Drawer (Shell Reference - Hidden by Default) -->
+<div class="fixed inset-0 bg-on-surface/40 backdrop-blur-sm z-[60] hidden">
+<aside class="h-full w-80 bg-[#f7f9ff] dark:bg-slate-950 shadow-2xl flex flex-col py-8 px-4">
+<div class="flex items-center gap-4 mb-12 px-4">
+<img class="w-12 h-12 rounded-full object-cover" data-alt="user profile avatar" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAJ6jkpASbnsVa_9GJ0dNb_JNWQGrmmGjOTQjOay0VjSKXPJQYE_djts8KR3fs_5ba2ADcBWenOCddHWJ6dH2L6mYQd_ifGyfgXfm9eKgYfllJH5XFCnYmdRfyXEXejlV0B3YC6CSBw69xXOdcGfA-s5w3g04PW0vSmFpz7xJPT8HaQQi5_5bcD-W9XN3-XEJfUQ_id8kOwCNtaR7CWJWRICA8ZXE64Z4gUCm-4QpIky3NDz7TZ6rw_t5QkOwiLlO-QoJezdwQSS5WV"/>
+<div>
+<p class="text-[#003178] font-bold headline-sm">Alex Walker</p>
+<p class="text-on-surface-variant text-xs">Premium Member</p>
+</div>
+</div>
+<nav class="space-y-2">
+<div class="flex items-center gap-4 px-4 py-3 bg-[#d9e2ff] dark:bg-blue-900 text-[#003178] dark:text-blue-100 font-bold rounded-lg">
+<span class="material-symbols-outlined">event_seat</span>
+<span>My Bookings</span>
+</div>
+<div class="flex items-center gap-4 px-4 py-3 text-[#434652] dark:text-slate-400 hover:bg-[#e7eefa] transition-colors rounded-lg">
+<span class="material-symbols-outlined">payments</span>
+<span>Payment Methods</span>
+</div>
+<div class="flex items-center gap-4 px-4 py-3 text-[#434652] dark:text-slate-400 hover:bg-[#e7eefa] transition-colors rounded-lg">
+<span class="material-symbols-outlined">help_outline</span>
+<span>Help Center</span>
+</div>
+<div class="flex items-center gap-4 px-4 py-3 text-[#434652] dark:text-slate-400 hover:bg-[#e7eefa] transition-colors rounded-lg">
+<span class="material-symbols-outlined">settings</span>
+<span>Settings</span>
+</div>
+</nav>
+</aside>
+</div>
+</body></html>

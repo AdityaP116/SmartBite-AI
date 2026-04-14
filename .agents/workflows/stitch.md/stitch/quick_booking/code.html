@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ParkFlow | Confirm Booking</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-primary": "#ffffff",
+                    "on-error": "#ffffff",
+                    "surface-bright": "#f7f9ff",
+                    "secondary-container": "#a0f399",
+                    "surface-container-low": "#edf4ff",
+                    "secondary": "#1b6d24",
+                    "inverse-surface": "#29313a",
+                    "surface-container-high": "#e1e9f4",
+                    "on-primary-fixed": "#001945",
+                    "surface-container": "#e7eefa",
+                    "on-secondary-container": "#217128",
+                    "on-secondary-fixed-variant": "#005312",
+                    "primary": "#003178",
+                    "surface-variant": "#dbe3ef",
+                    "surface-container-lowest": "#ffffff",
+                    "tertiary-fixed-dim": "#91d78a",
+                    "on-secondary-fixed": "#002204",
+                    "background": "#f7f9ff",
+                    "on-tertiary": "#ffffff",
+                    "tertiary-fixed": "#acf4a4",
+                    "on-primary-container": "#a1bbff",
+                    "on-primary-fixed-variant": "#00429c",
+                    "surface-tint": "#2b5bb5",
+                    "on-tertiary-fixed-variant": "#0c5216",
+                    "primary-fixed": "#d9e2ff",
+                    "on-secondary": "#ffffff",
+                    "surface": "#f7f9ff",
+                    "error-container": "#ffdad6",
+                    "surface-container-highest": "#dbe3ef",
+                    "secondary-fixed": "#a3f69c",
+                    "on-error-container": "#93000a",
+                    "on-surface-variant": "#434652",
+                    "primary-fixed-dim": "#b0c6ff",
+                    "on-tertiary-container": "#88cd81",
+                    "inverse-on-surface": "#e9f1fd",
+                    "tertiary-container": "#14581b",
+                    "on-tertiary-fixed": "#002203",
+                    "on-background": "#141c24",
+                    "inverse-primary": "#b0c6ff",
+                    "secondary-fixed-dim": "#88d982",
+                    "primary-container": "#0d47a1",
+                    "outline": "#737783",
+                    "surface-dim": "#d3dbe6",
+                    "error": "#ba1a1a",
+                    "outline-variant": "#c3c6d4",
+                    "on-surface": "#141c24",
+                    "tertiary": "#003f0b"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Inter"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Inter', sans-serif; }
+        .glass-overlay {
+            background: rgba(219, 227, 239, 0.7);
+            backdrop-filter: blur(12px);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface min-h-screen flex flex-col">
+<!-- TopAppBar -->
+<nav class="w-full top-0 px-6 py-4 bg-[#f7f9ff] dark:bg-slate-950 sticky z-50">
+<div class="flex justify-between items-center w-full max-w-7xl mx-auto">
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined text-[#003178] dark:text-blue-400 active:scale-95 duration-200">arrow_back</button>
+<h1 class="font-['Inter'] tracking-tighter text-2xl font-bold text-[#003178] dark:text-blue-400">ParkFlow</h1>
+</div>
+<div class="flex items-center gap-4">
+<img alt="User profile" class="w-10 h-10 rounded-full border-2 border-primary-fixed" data-alt="Close-up portrait of a professional man with a kind smile, clean studio lighting, soft blurred background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuChRNaKjpiUuKPZko5d0b7zLtvWGAtlI89zBXIMnA22HGnQ6x808prgRlCMFs9zl74pRTMn8UEtP2nWJ1r5qzRtuX4kw6IBzMhivnJwc_8LRokO3EGLm-fv6Xu3qFR52CizZDL4hyCxQ_3gSyxJPSQRcgrYCianc8r-CVu8LmavM-MabinMgxDp-k4dQV-EVmimStUxcOEdRJleKHa6sBzmP4wDM61WPpD9gq_eG--oUL4aBy8GlfliditmU6TFB-vXQWCSdEF9sgNl"/>
+</div>
+</div>
+</nav>
+<main class="flex-grow max-w-2xl mx-auto w-full px-6 py-8 pb-32">
+<!-- Editorial Headline -->
+<header class="mb-10">
+<span class="text-secondary font-bold tracking-widest text-[10px] uppercase block mb-2">Final Step</span>
+<h2 class="text-4xl font-extrabold tracking-tighter text-on-surface leading-none">Confirm Spot</h2>
+</header>
+<!-- Bento Grid Layout for Summary -->
+<div class="grid grid-cols-1 md:grid-cols-6 gap-4 mb-8">
+<!-- Map Preview (Asymmetric) -->
+<div class="md:col-span-4 h-48 rounded-xl overflow-hidden relative group">
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/40 to-transparent z-10"></div>
+<img alt="Parking map" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Top down architectural map view of a modern urban city center with clean blue and grey stylized roads" data-location="San Francisco" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDy4eSqwOYYhUTrqgWSlwndFikihNztnuiKZ-G2SGEaIyvKfJNwUnJSNzoY8xaIEYFwVgbmJobi1As2zrYvXkz-mKPN9tb7zT318EI5XGkXK-n8hLI1VySZmATqTC3wApoCsk_V2EJqFclYWRRJx7t1eUbdPDDF1ige2lrw648Crc9jfKOrMjwB2y9ReanJcmjhZX1CkEBfZ3Lrl3Tq99mJpdsG_xSBs4_MlEU-28ZlHpjcaPdjuWyuufuSg5Subu5u8IrxsuUiwuba"/>
+<div class="absolute bottom-4 left-4 z-20 text-white">
+<p class="text-sm font-medium opacity-80">Location</p>
+<p class="font-bold">Financial District Central</p>
+</div>
+</div>
+<!-- Time Block -->
+<div class="md:col-span-2 bg-surface-container-low rounded-xl p-6 flex flex-col justify-center border-b-4 border-primary">
+<span class="material-symbols-outlined text-primary mb-2">schedule</span>
+<p class="text-[10px] font-bold uppercase tracking-widest text-on-surface-variant">Duration</p>
+<p class="text-xl font-extrabold text-primary">2 Hours</p>
+<p class="text-xs text-on-surface-variant">Ends 4:45 PM</p>
+</div>
+</div>
+<!-- Details List (No Lines, Tonal Separation) -->
+<div class="space-y-4 mb-10">
+<div class="bg-surface-container-lowest p-5 rounded-xl flex items-center justify-between shadow-[0_4px_24px_rgba(20,28,36,0.04)]">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-secondary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-on-secondary-container">directions_car</span>
+</div>
+<div>
+<p class="text-[10px] font-bold uppercase tracking-widest text-on-surface-variant">Vehicle</p>
+<p class="font-bold">Tesla Model 3 • ABC-1234</p>
+</div>
+</div>
+<button class="text-primary font-bold text-xs hover:underline transition-all">Change</button>
+</div>
+<div class="bg-surface-container-lowest p-5 rounded-xl flex items-center justify-between shadow-[0_4px_24px_rgba(20,28,36,0.04)]">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-primary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">payments</span>
+</div>
+<div>
+<p class="text-[10px] font-bold uppercase tracking-widest text-on-surface-variant">Payment</p>
+<p class="font-bold">•••• 9012 (Apple Pay)</p>
+</div>
+</div>
+<button class="text-primary font-bold text-xs hover:underline transition-all">Edit</button>
+</div>
+</div>
+<!-- Price Breakdown -->
+<section class="bg-surface-container p-6 rounded-xl mb-12">
+<div class="flex justify-between items-center mb-2">
+<span class="text-on-surface-variant text-sm">Parking Fee (2h)</span>
+<span class="font-medium">$12.00</span>
+</div>
+<div class="flex justify-between items-center mb-4">
+<span class="text-on-surface-variant text-sm">Service Charge</span>
+<span class="font-medium">$0.50</span>
+</div>
+<div class="h-px bg-outline-variant/20 mb-4"></div>
+<div class="flex justify-between items-end">
+<div>
+<h3 class="text-2xl font-extrabold text-on-surface tracking-tighter">Total</h3>
+<p class="text-[10px] text-on-surface-variant uppercase tracking-widest">Inclusive of all taxes</p>
+</div>
+<div class="text-3xl font-black text-primary">$12.50</div>
+</div>
+</section>
+<!-- Primary Action -->
+<button class="w-full bg-primary text-on-primary py-5 rounded-xl font-bold text-lg flex items-center justify-center gap-3 active:scale-95 transition-all shadow-xl hover:bg-primary-container">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">bolt</span>
+            One-Tap Pay
+        </button>
+<p class="text-center mt-6 text-xs text-on-surface-variant/70 px-8">
+            By confirming, you agree to the ParkFlow Terms of Service and Parking Garage Rules.
+        </p>
+</main>
+<!-- Success Overlay (Hidden by Default/Simulated for Design Quality) -->
+<!-- This section demonstrates the "Success Checkmark" requested -->
+<div class="fixed inset-0 z-[100] glass-overlay flex items-center justify-center p-6 hidden">
+<div class="bg-surface-container-lowest w-full max-w-sm rounded-[2rem] p-10 flex flex-col items-center text-center shadow-2xl">
+<div class="w-24 h-24 rounded-full bg-secondary flex items-center justify-center mb-8 animate-bounce">
+<span class="material-symbols-outlined text-white text-5xl" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<h2 class="text-3xl font-black tracking-tighter text-on-surface mb-2">Spot Reserved!</h2>
+<p class="text-on-surface-variant mb-8">Navigation is ready. Your space is held for 15 minutes.</p>
+<button class="w-full bg-primary text-on-primary py-4 rounded-xl font-bold">Start Navigation</button>
+</div>
+</div>
+<!-- Bottom Navigation Shell (Suppressed for focused Transactional Flow as per rules, but showing for completion of requested screens if it were top-level) -->
+<!-- Per Rule: suppressed on checkout. -->
+<!-- Placeholder for FAB (Suppressed for Transactional screen) -->
+</body></html>

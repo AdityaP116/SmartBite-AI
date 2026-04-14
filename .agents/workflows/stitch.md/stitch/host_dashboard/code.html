@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-primary": "#ffffff",
+                    "on-error": "#ffffff",
+                    "surface-bright": "#f7f9ff",
+                    "secondary-container": "#a0f399",
+                    "surface-container-low": "#edf4ff",
+                    "secondary": "#1b6d24",
+                    "inverse-surface": "#29313a",
+                    "surface-container-high": "#e1e9f4",
+                    "on-primary-fixed": "#001945",
+                    "surface-container": "#e7eefa",
+                    "on-secondary-container": "#217128",
+                    "on-secondary-fixed-variant": "#005312",
+                    "primary": "#003178",
+                    "surface-variant": "#dbe3ef",
+                    "surface-container-lowest": "#ffffff",
+                    "tertiary-fixed-dim": "#91d78a",
+                    "on-secondary-fixed": "#002204",
+                    "background": "#f7f9ff",
+                    "on-tertiary": "#ffffff",
+                    "tertiary-fixed": "#acf4a4",
+                    "on-primary-container": "#a1bbff",
+                    "on-primary-fixed-variant": "#00429c",
+                    "surface-tint": "#2b5bb5",
+                    "on-tertiary-fixed-variant": "#0c5216",
+                    "primary-fixed": "#d9e2ff",
+                    "on-secondary": "#ffffff",
+                    "surface": "#f7f9ff",
+                    "error-container": "#ffdad6",
+                    "surface-container-highest": "#dbe3ef",
+                    "secondary-fixed": "#a3f69c",
+                    "on-error-container": "#93000a",
+                    "on-surface-variant": "#434652",
+                    "primary-fixed-dim": "#b0c6ff",
+                    "on-tertiary-container": "#88cd81",
+                    "inverse-on-surface": "#e9f1fd",
+                    "tertiary-container": "#14581b",
+                    "on-tertiary-fixed": "#002203",
+                    "on-background": "#141c24",
+                    "inverse-primary": "#b0c6ff",
+                    "secondary-fixed-dim": "#88d982",
+                    "primary-container": "#0d47a1",
+                    "outline": "#737783",
+                    "surface-dim": "#d3dbe6",
+                    "error": "#ba1a1a",
+                    "outline-variant": "#c3c6d4",
+                    "on-surface": "#141c24",
+                    "tertiary": "#003f0b"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Inter"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .headline-lg { font-size: 2rem; line-height: 2.5rem; font-weight: 700; }
+        .body-lg { font-size: 1.125rem; line-height: 1.75rem; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary-fixed selection:text-on-primary-fixed">
+<header class="w-full top-0 px-6 py-4 bg-[#f7f9ff] dark:bg-slate-950">
+<div class="flex justify-between items-center w-full max-w-7xl mx-auto">
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined text-[#003178] dark:text-blue-400 active:scale-95 duration-200">menu</button>
+<h1 class="text-2xl font-bold tracking-tighter text-[#003178] dark:text-blue-400 font-headline">ParkFlow</h1>
+</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-[#434652] dark:text-slate-400 hover:bg-[#e7eefa] dark:hover:bg-slate-800 transition-colors px-3 py-1 rounded-lg" href="#">Home</a>
+<a class="text-[#434652] dark:text-slate-400 hover:bg-[#e7eefa] dark:hover:bg-slate-800 transition-colors px-3 py-1 rounded-lg" href="#">Map</a>
+<a class="text-[#434652] dark:text-slate-400 hover:bg-[#e7eefa] dark:hover:bg-slate-800 transition-colors px-3 py-1 rounded-lg" href="#">Activity</a>
+<a class="text-[#003178] dark:text-blue-300 font-bold px-3 py-1 rounded-lg" href="#">Host</a>
+</div>
+<div class="flex items-center gap-3">
+<span class="hidden md:block text-sm font-medium text-on-surface-variant">Alex Walker</span>
+<img alt="User profile" class="w-10 h-10 rounded-full border-2 border-primary-fixed" data-alt="professional headshot of a smiling man with clean-cut appearance against a neutral blurred office background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCbRLO45Zb9D0MPU90Iqe3okkCpGWLf4IWRjBGdgI0IqFaZFs18oi-n03GGG6ppUrF7ESOQTZJiFbhzgfh6RBQZPBELOfMtlugBzfS86flSQhJk9qD3bR2Va_W84dG5BeeLnpEu8ssXG8da6F--U6gs2cPNSkmcHMip0sP0EMGcO3cXjvvqTJl0Tv4sb-vIwgi3SCuOEeBusI7fq2vCU7EULLzpiC11qp4awjPurMqlEEBeXX83Ygslyh-RR4N7iG_jEzmR1M2UF04J"/>
+</div>
+</div>
+</header>
+<main class="max-w-7xl mx-auto px-6 py-8 pb-32">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+<div class="space-y-1">
+<p class="text-primary font-semibold tracking-widest uppercase text-xs">Overview</p>
+<h2 class="headline-lg tracking-tight text-on-surface">Host Dashboard</h2>
+</div>
+<div class="flex gap-2">
+<button class="bg-surface-container-highest px-6 py-2.5 rounded-xl font-bold text-sm flex items-center gap-2 hover:bg-surface-variant transition-colors">
+<span class="material-symbols-outlined text-lg">add</span>
+                    New Listing
+                </button>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+<div class="md:col-span-8 space-y-6">
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-[0_24px_40px_rgba(20,28,36,0.06)] relative overflow-hidden group">
+<div class="flex justify-between items-start mb-8">
+<div>
+<h3 class="font-bold text-xl mb-1">Weekly Earnings</h3>
+<p class="text-on-surface-variant text-sm">Oct 23 - Oct 29, 2023</p>
+</div>
+<div class="text-right">
+<span class="text-3xl font-black text-primary">$482.50</span>
+<p class="text-secondary font-bold text-xs flex items-center justify-end gap-1">
+<span class="material-symbols-outlined text-sm">trending_up</span>
+                                +12.4%
+                            </p>
+</div>
+</div>
+<div class="h-48 w-full flex items-end justify-between gap-2 px-2">
+<div class="w-full bg-surface-container rounded-t-lg transition-all hover:bg-primary-fixed-dim relative group/bar" style="height: 40%;">
+<div class="absolute -top-8 left-1/2 -translate-x-1/2 opacity-0 group-hover/bar:opacity-100 bg-on-surface text-white text-[10px] px-2 py-1 rounded transition-opacity">Mon</div>
+</div>
+<div class="w-full bg-surface-container rounded-t-lg transition-all hover:bg-primary-fixed-dim relative group/bar" style="height: 65%;"></div>
+<div class="w-full bg-surface-container rounded-t-lg transition-all hover:bg-primary-fixed-dim relative group/bar" style="height: 45%;"></div>
+<div class="w-full bg-surface-container rounded-t-lg transition-all hover:bg-primary-fixed-dim relative group/bar" style="height: 85%;"></div>
+<div class="w-full bg-primary rounded-t-lg transition-all relative group/bar" style="height: 95%;">
+<div class="absolute -top-10 left-1/2 -translate-x-1/2 bg-primary text-white text-xs font-bold px-2 py-1 rounded shadow-lg">Fri: $112</div>
+</div>
+<div class="w-full bg-surface-container rounded-t-lg transition-all hover:bg-primary-fixed-dim relative group/bar" style="height: 70%;"></div>
+<div class="w-full bg-surface-container rounded-t-lg transition-all hover:bg-primary-fixed-dim relative group/bar" style="height: 55%;"></div>
+</div>
+</div>
+<div class="bg-surface-container-low p-6 rounded-xl">
+<div class="flex items-center justify-between mb-6">
+<h3 class="font-bold text-lg">Active Listings</h3>
+<button class="text-primary text-sm font-bold">View all</button>
+</div>
+<div class="space-y-4">
+<div class="bg-surface-container-lowest p-4 rounded-xl flex items-center gap-4 transition-transform active:scale-[0.98]">
+<div class="w-16 h-16 rounded-lg bg-cover bg-center shrink-0" data-alt="a clean concrete driveway of a modern suburban house with manicured lawn and glass garage door" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCuXvWcJA2bAPjlUyBgJjFlPE9XDnYOdZ_Pq5e2S3BSt4xTuJJgwg5rGDOSupW3elG-7CcpU-HWvqZA51j6ltqdz41hMXTccRkOkmtw0l9sCI7SOfAfJX9n4q1QEqRsHdZcBhKDyCxNpTC4zL29-rslSw70u27qy1CfzaKUlTOkzFC_y2g5Sx6T7QEQWgOF7PNnzr6830pAByz9o5LHZcMFvFWFPQnDsEg9EEPu8ungbXtYiQ3IKSflyUAfT7B0ILja4TU1ARU4RSuA')"></div>
+<div class="flex-1">
+<h4 class="font-bold text-on-surface">Downtown Core • Spot 04</h4>
+<p class="text-xs text-on-surface-variant">124 King St, Toronto</p>
+<div class="flex gap-4 mt-2">
+<span class="text-[10px] font-bold uppercase tracking-widest text-secondary flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span> Available
+                                    </span>
+<span class="text-[10px] font-bold uppercase tracking-widest text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[12px]">payments</span> $6.50/hr
+                                    </span>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline">chevron_right</span>
+</div>
+<div class="bg-surface-container-lowest p-4 rounded-xl flex items-center gap-4 transition-transform active:scale-[0.98]">
+<div class="w-16 h-16 rounded-lg bg-cover bg-center shrink-0" data-alt="underground residential parking garage with bright LED lighting and clean painted lines on the floor" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDAyjkz3NMYKFbmPU1NBul8N6HtsdY5_anehz0Q6TapH95QT4k1AvcorzdvsttyVl6yBzw5HreFNHQgW56w91rc3b07emwMJnPqLXIo78_zc3ucjFCkBAjwxjrdKvMmWEYt9wGw1G97_gVWW4Kek4I9vDtvvZS71YaecEdIvxH_Ui2yx-ll5JMdx2bgEzGGLPDDB2eLnZSIOcmW5XD2nvk30mnhMD40sh_dpYuDy1Rm3Pn_tG4Snf00-TfwS-vjsKbtROoti9c4_zcg')"></div>
+<div class="flex-1">
+<h4 class="font-bold text-on-surface">Financial District • Spot B1</h4>
+<p class="text-xs text-on-surface-variant">88 Bay St, Toronto</p>
+<div class="flex gap-4 mt-2">
+<span class="text-[10px] font-bold uppercase tracking-widest text-tertiary-container flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary"></span> Reserved
+                                    </span>
+<span class="text-[10px] font-bold uppercase tracking-widest text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[12px]">payments</span> $8.00/hr
+                                    </span>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline">chevron_right</span>
+</div>
+</div>
+</div>
+</div>
+<div class="md:col-span-4 space-y-6">
+<div class="bg-primary-container text-white p-6 rounded-xl relative overflow-hidden group">
+<div class="absolute -right-4 -top-4 w-24 h-24 bg-white/10 rounded-full blur-2xl group-hover:scale-150 transition-transform duration-700"></div>
+<div class="relative z-10">
+<div class="flex items-center gap-2 mb-3">
+<span class="material-symbols-outlined text-secondary-container" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+<span class="text-xs font-black uppercase tracking-widest text-secondary-container">Smart Pricing</span>
+</div>
+<h3 class="text-lg font-bold leading-tight mb-2">Increase your rate by $2.00 today.</h3>
+<p class="text-blue-100 text-sm mb-6">Toronto Maple Leafs game starts in 3 hours. Demand is 85% higher than usual in your zone.</p>
+<button class="w-full bg-secondary-container text-on-secondary-container font-bold py-3 rounded-lg text-sm active:scale-95 transition-all">
+                            Apply Suggestion
+                        </button>
+</div>
+</div>
+<div class="bg-surface-container p-6 rounded-xl">
+<div class="flex items-center justify-between mb-6">
+<h3 class="font-bold text-lg">Availability</h3>
+<span class="text-xs font-bold text-primary">October</span>
+</div>
+<div class="grid grid-cols-7 gap-1 text-center mb-4">
+<span class="text-[10px] font-bold text-outline uppercase">M</span>
+<span class="text-[10px] font-bold text-outline uppercase">T</span>
+<span class="text-[10px] font-bold text-outline uppercase">W</span>
+<span class="text-[10px] font-bold text-outline uppercase">T</span>
+<span class="text-[10px] font-bold text-outline uppercase">F</span>
+<span class="text-[10px] font-bold text-outline uppercase">S</span>
+<span class="text-[10px] font-bold text-outline uppercase">S</span>
+<button class="h-9 flex items-center justify-center text-sm rounded-lg hover:bg-surface-variant">23</button>
+<button class="h-9 flex items-center justify-center text-sm rounded-lg hover:bg-surface-variant">24</button>
+<button class="h-9 flex items-center justify-center text-sm rounded-lg hover:bg-surface-variant">25</button>
+<button class="h-9 flex items-center justify-center text-sm rounded-lg hover:bg-surface-variant">26</button>
+<button class="h-9 flex items-center justify-center text-sm rounded-lg bg-primary text-white font-bold ring-4 ring-primary/20">27</button>
+<button class="h-9 flex items-center justify-center text-sm rounded-lg bg-secondary-fixed text-on-secondary-fixed font-bold">28</button>
+<button class="h-9 flex items-center justify-center text-sm rounded-lg bg-secondary-fixed text-on-secondary-fixed font-bold">29</button>
+<button class="h-9 flex items-center justify-center text-sm rounded-lg hover:bg-surface-variant">30</button>
+<button class="h-9 flex items-center justify-center text-sm rounded-lg hover:bg-surface-variant">31</button>
+<span class="h-9 flex items-center justify-center text-sm text-outline/30">1</span>
+<span class="h-9 flex items-center justify-center text-sm text-outline/30">2</span>
+<span class="h-9 flex items-center justify-center text-sm text-outline/30">3</span>
+<span class="h-9 flex items-center justify-center text-sm text-outline/30">4</span>
+<span class="h-9 flex items-center justify-center text-sm text-outline/30">5</span>
+</div>
+<div class="space-y-3 pt-4 border-t border-outline/10">
+<div class="flex items-center gap-3">
+<span class="w-3 h-3 rounded-full bg-primary"></span>
+<span class="text-xs font-medium">Selected Date</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="w-3 h-3 rounded-full bg-secondary-fixed"></span>
+<span class="text-xs font-medium">Auto-Boost active</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-2 bg-[#f7f9ff]/70 dark:bg-slate-950/70 backdrop-blur-xl shadow-[0_-4px_24px_rgba(20,28,36,0.06)] rounded-t-[0.5rem]">
+<div class="flex flex-col items-center justify-center text-[#434652] dark:text-slate-400 px-4 py-2 hover:text-[#003178] active:scale-90 transition-transform">
+<span class="material-symbols-outlined">home</span>
+<span class="font-['Inter'] uppercase tracking-widest text-[10px] font-bold">Home</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#434652] dark:text-slate-400 px-4 py-2 hover:text-[#003178] active:scale-90 transition-transform">
+<span class="material-symbols-outlined">map</span>
+<span class="font-['Inter'] uppercase tracking-widest text-[10px] font-bold">Map</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#434652] dark:text-slate-400 px-4 py-2 hover:text-[#003178] active:scale-90 transition-transform">
+<span class="material-symbols-outlined">receipt_long</span>
+<span class="font-['Inter'] uppercase tracking-widest text-[10px] font-bold">Activity</span>
+</div>
+<div class="flex flex-col items-center justify-center bg-[#d9e2ff] dark:bg-blue-900/40 text-[#003178] dark:text-blue-100 rounded-lg px-4 py-2 active:scale-90 transition-transform">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="font-['Inter'] uppercase tracking-widest text-[10px] font-bold">Host</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#434652] dark:text-slate-400 px-4 py-2 hover:text-[#003178] active:scale-90 transition-transform">
+<span class="material-symbols-outlined">person</span>
+<span class="font-['Inter'] uppercase tracking-widest text-[10px] font-bold">Profile</span>
+</div>
+</nav>
+</body></html>

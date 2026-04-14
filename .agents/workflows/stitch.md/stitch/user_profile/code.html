@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ParkFlow Profile</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-primary": "#ffffff",
+                    "on-error": "#ffffff",
+                    "surface-bright": "#f7f9ff",
+                    "secondary-container": "#a0f399",
+                    "surface-container-low": "#edf4ff",
+                    "secondary": "#1b6d24",
+                    "inverse-surface": "#29313a",
+                    "surface-container-high": "#e1e9f4",
+                    "on-primary-fixed": "#001945",
+                    "surface-container": "#e7eefa",
+                    "on-secondary-container": "#217128",
+                    "on-secondary-fixed-variant": "#005312",
+                    "primary": "#003178",
+                    "surface-variant": "#dbe3ef",
+                    "surface-container-lowest": "#ffffff",
+                    "tertiary-fixed-dim": "#91d78a",
+                    "on-secondary-fixed": "#002204",
+                    "background": "#f7f9ff",
+                    "on-tertiary": "#ffffff",
+                    "tertiary-fixed": "#acf4a4",
+                    "on-primary-container": "#a1bbff",
+                    "on-primary-fixed-variant": "#00429c",
+                    "surface-tint": "#2b5bb5",
+                    "on-tertiary-fixed-variant": "#0c5216",
+                    "primary-fixed": "#d9e2ff",
+                    "on-secondary": "#ffffff",
+                    "surface": "#f7f9ff",
+                    "error-container": "#ffdad6",
+                    "surface-container-highest": "#dbe3ef",
+                    "secondary-fixed": "#a3f69c",
+                    "on-error-container": "#93000a",
+                    "on-surface-variant": "#434652",
+                    "primary-fixed-dim": "#b0c6ff",
+                    "on-tertiary-container": "#88cd81",
+                    "inverse-on-surface": "#e9f1fd",
+                    "tertiary-container": "#14581b",
+                    "on-tertiary-fixed": "#002203",
+                    "on-background": "#141c24",
+                    "inverse-primary": "#b0c6ff",
+                    "secondary-fixed-dim": "#88d982",
+                    "primary-container": "#0d47a1",
+                    "outline": "#737783",
+                    "surface-dim": "#d3dbe6",
+                    "error": "#ba1a1a",
+                    "outline-variant": "#c3c6d4",
+                    "on-surface": "#141c24",
+                    "tertiary": "#003f0b"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Inter"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface min-h-screen pb-24">
+<!-- TopAppBar Section -->
+<header class="bg-[#f7f9ff] dark:bg-slate-950 w-full top-0 px-6 py-4 flex justify-between items-center w-full max-w-7xl mx-auto">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-[#003178] dark:text-blue-400 cursor-pointer" data-icon="menu">menu</span>
+<h1 class="text-2xl font-bold tracking-tighter text-[#003178] dark:text-blue-400">ParkFlow</h1>
+</div>
+<div class="w-10 h-10 rounded-full overflow-hidden bg-surface-container">
+<img alt="User profile" data-alt="Close-up portrait of a confident young man with a friendly smile, high-end studio lighting on a soft blue background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCcjlNJwA7hZbYwqoY0TSUGF7f5EuKTTrrR8jn84zDksrHEXb8OsEBM4v9zJTXp-jXLJPdhW3Zv5CjRw40EzFp_gxPtMTUmvbk-mUtT3f40ip3bn59RNPj26e-FVvlmThq__dg_0MZae6PHXDIIbj6c8aMcm98AF4gwil0cbJjDpnILnAkmjqeazebYPkGCWTG0-r1Opbr7fasBUjBL2Ax5tUuJKwSP2zgDSiBqLWJM5juSqXkGKGw5Xe_r4YoPqVUHdj17lBgi84rk"/>
+</div>
+</header>
+<main class="max-w-xl mx-auto px-6 py-8 space-y-8">
+<!-- Profile Hero Section (Bento Inspired) -->
+<section class="relative">
+<div class="bg-surface-container-low rounded-xl p-8 flex flex-col items-center text-center space-y-4">
+<div class="relative">
+<div class="w-28 h-28 rounded-full border-4 border-surface-container-lowest overflow-hidden shadow-sm">
+<img alt="Alex Walker" data-alt="Professional headshot of a young male executive, Alex Walker, with warm lighting and a soft-focus urban office background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCPMox1XVhmV3LRosFcUGrT31LDFVaVJvLrPKRmi_jE8LeXqjynoTmNNKtPk7oo8fAe1ZxE2qF_T3RZm7OU1YQufJSGwiwy-y7qBo-ZPUsB9bMSZer6bkv_TpOgirRiTIp50HWLlDkjRB4830eIRj9a6MB5EMFW8qweR9nEYj6xoFWe5VRxm1M4zagDwojVFG5ADf7WNkszYUeVZhmba7rMm2oET7mdP8qgMplsTrtTv4bgIL_JfVbn6T3J6GNlyelVqDPpbH_5-PDh"/>
+</div>
+<div class="absolute bottom-1 right-1 bg-secondary text-on-primary w-8 h-8 rounded-full flex items-center justify-center border-2 border-surface-container-lowest">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+</div>
+<div>
+<h2 class="text-3xl font-extrabold tracking-tighter text-primary">Alex Walker</h2>
+<div class="flex items-center justify-center gap-2 mt-1">
+<span class="text-secondary font-bold flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+                            4.9 Rating
+                        </span>
+<span class="text-outline-variant">•</span>
+<span class="text-on-surface-variant text-sm font-medium">Premium Member</span>
+</div>
+</div>
+<div class="grid grid-cols-3 gap-4 w-full pt-4 border-t border-outline-variant/10">
+<div class="flex flex-col">
+<span class="text-primary font-bold text-lg">128</span>
+<span class="text-[10px] uppercase tracking-widest text-on-surface-variant font-bold">Bookings</span>
+</div>
+<div class="flex flex-col">
+<span class="text-primary font-bold text-lg">42</span>
+<span class="text-[10px] uppercase tracking-widest text-on-surface-variant font-bold">Saved</span>
+</div>
+<div class="flex flex-col">
+<span class="text-primary font-bold text-lg">2.4k</span>
+<span class="text-[10px] uppercase tracking-widest text-on-surface-variant font-bold">Points</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Menu Section (Tonal Layering Principle) -->
+<nav class="space-y-3">
+<h3 class="text-[10px] uppercase tracking-[0.2em] font-bold text-outline ml-1 mb-4">Account &amp; Settings</h3>
+<div class="space-y-2">
+<a class="group flex items-center justify-between p-5 bg-surface-container-lowest rounded-xl hover:bg-surface-container transition-colors duration-200" href="#">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-primary group-hover:bg-primary-fixed transition-colors">
+<span class="material-symbols-outlined" data-icon="receipt_long">receipt_long</span>
+</div>
+<span class="font-bold text-on-surface">Booking History</span>
+</div>
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors">chevron_right</span>
+</a>
+<a class="group flex items-center justify-between p-5 bg-surface-container-lowest rounded-xl hover:bg-surface-container transition-colors duration-200" href="#">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-primary group-hover:bg-primary-fixed transition-colors">
+<span class="material-symbols-outlined" data-icon="payments">payments</span>
+</div>
+<span class="font-bold text-on-surface">Payment Methods</span>
+</div>
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors">chevron_right</span>
+</a>
+<a class="group flex items-center justify-between p-5 bg-surface-container-lowest rounded-xl hover:bg-surface-container transition-colors duration-200" href="#">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-primary group-hover:bg-primary-fixed transition-colors">
+<span class="material-symbols-outlined" data-icon="location_on">location_on</span>
+</div>
+<span class="font-bold text-on-surface">Saved Locations</span>
+</div>
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors">chevron_right</span>
+</a>
+<a class="group flex items-center justify-between p-5 bg-surface-container-lowest rounded-xl hover:bg-surface-container transition-colors duration-200" href="#">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-primary group-hover:bg-primary-fixed transition-colors">
+<span class="material-symbols-outlined" data-icon="help_outline">help_outline</span>
+</div>
+<span class="font-bold text-on-surface">Help Center</span>
+</div>
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors">chevron_right</span>
+</a>
+<a class="group flex items-center justify-between p-5 bg-surface-container-lowest rounded-xl hover:bg-surface-container transition-colors duration-200" href="#">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-primary group-hover:bg-primary-fixed transition-colors">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+</div>
+<span class="font-bold text-on-surface">Settings</span>
+</div>
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors">chevron_right</span>
+</a>
+</div>
+</nav>
+<!-- Referral Card (Bento Style) -->
+<div class="bg-primary-container p-6 rounded-xl relative overflow-hidden group">
+<div class="relative z-10 flex flex-col gap-2">
+<h4 class="text-on-primary-container text-lg font-bold">Refer a Friend</h4>
+<p class="text-on-primary-container/80 text-sm max-w-[200px]">Give $10, get $10. Spread the flow of easy parking.</p>
+<button class="mt-4 bg-secondary-container text-on-secondary-container px-4 py-2 rounded-lg font-bold text-xs uppercase tracking-widest w-fit active:scale-95 transition-transform">Invite Now</button>
+</div>
+<span class="material-symbols-outlined absolute -right-4 -bottom-4 text-[120px] text-on-primary-container/10 group-hover:scale-110 transition-transform" data-icon="group">group</span>
+</div>
+</main>
+<!-- BottomNavBar Section -->
+<nav class="fixed bottom-0 left-0 w-full z-50 bg-[#f7f9ff]/70 backdrop-blur-xl flex justify-around items-center px-4 pb-6 pt-2 shadow-[0_-4px_24px_rgba(20,28,36,0.06)] rounded-t-[0.5rem]">
+<a class="flex flex-col items-center justify-center text-[#434652] px-4 py-2 hover:text-[#003178] active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="font-['Inter'] uppercase tracking-widest text-[10px] font-bold mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#434652] px-4 py-2 hover:text-[#003178] active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined" data-icon="map">map</span>
+<span class="font-['Inter'] uppercase tracking-widest text-[10px] font-bold mt-1">Map</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#434652] px-4 py-2 hover:text-[#003178] active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined" data-icon="receipt_long">receipt_long</span>
+<span class="font-['Inter'] uppercase tracking-widest text-[10px] font-bold mt-1">Activity</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#434652] px-4 py-2 hover:text-[#003178] active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span class="font-['Inter'] uppercase tracking-widest text-[10px] font-bold mt-1">Host</span>
+</a>
+<!-- Active Tab: Profile -->
+<a class="flex flex-col items-center justify-center bg-[#d9e2ff] text-[#003178] rounded-lg px-4 py-2 active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined" data-icon="person" style="font-variation-settings: 'FILL' 1;">person</span>
+<span class="font-['Inter'] uppercase tracking-widest text-[10px] font-bold mt-1">Profile</span>
+</a>
+</nav>
+</body></html>

@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-primary": "#ffffff",
+                    "on-error": "#ffffff",
+                    "surface-bright": "#f7f9ff",
+                    "secondary-container": "#a0f399",
+                    "surface-container-low": "#edf4ff",
+                    "secondary": "#1b6d24",
+                    "inverse-surface": "#29313a",
+                    "surface-container-high": "#e1e9f4",
+                    "on-primary-fixed": "#001945",
+                    "surface-container": "#e7eefa",
+                    "on-secondary-container": "#217128",
+                    "on-secondary-fixed-variant": "#005312",
+                    "primary": "#003178",
+                    "surface-variant": "#dbe3ef",
+                    "surface-container-lowest": "#ffffff",
+                    "tertiary-fixed-dim": "#91d78a",
+                    "on-secondary-fixed": "#002204",
+                    "background": "#f7f9ff",
+                    "on-tertiary": "#ffffff",
+                    "tertiary-fixed": "#acf4a4",
+                    "on-primary-container": "#a1bbff",
+                    "on-primary-fixed-variant": "#00429c",
+                    "surface-tint": "#2b5bb5",
+                    "on-tertiary-fixed-variant": "#0c5216",
+                    "primary-fixed": "#d9e2ff",
+                    "on-secondary": "#ffffff",
+                    "surface": "#f7f9ff",
+                    "error-container": "#ffdad6",
+                    "surface-container-highest": "#dbe3ef",
+                    "secondary-fixed": "#a3f69c",
+                    "on-error-container": "#93000a",
+                    "on-surface-variant": "#434652",
+                    "primary-fixed-dim": "#b0c6ff",
+                    "on-tertiary-container": "#88cd81",
+                    "inverse-on-surface": "#e9f1fd",
+                    "tertiary-container": "#14581b",
+                    "on-tertiary-fixed": "#002203",
+                    "on-background": "#141c24",
+                    "inverse-primary": "#b0c6ff",
+                    "secondary-fixed-dim": "#88d982",
+                    "primary-container": "#0d47a1",
+                    "outline": "#737783",
+                    "surface-dim": "#d3dbe6",
+                    "error": "#ba1a1a",
+                    "outline-variant": "#c3c6d4",
+                    "on-surface": "#141c24",
+                    "tertiary": "#003f0b"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Inter"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        }
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .nav-gradient {
+            background: linear-gradient(135deg, #003178 0%, #0d47a1 100%);
+        }
+        .glass-panel {
+            background-color: rgba(219, 227, 239, 0.7);
+            backdrop-filter: blur(12px);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body overflow-hidden h-screen w-screen">
+<div class="relative h-full w-full">
+<img class="absolute inset-0 w-full h-full object-cover" data-alt="Modern 3D simplified vector map view of a city grid with soft pastel colors and a prominent blue navigation route line" data-location="San Francisco" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDPjMoIZD_jR5dd9DlThekJRJO40XERw_AFyAntmHQKfT4XHlLFRYndbqZkEbhmjx9IOpzO6Ae1ERCDBfUfKsdxChwRB2dzeNPjsdA1cjVWk3qSrfdxcmoI7KiiQNoSEHiKiaA17fK8ObhrJdmT0Zm826x0m_8dh2SX6eLHwpO43s4T_ZlcihGfa3YR-7nNUsY0ADQZ6ckI1YaDzIuegvQ50iCIvZ5Lw_KJ0HHsErO4h1gk_vOODxT0q8anLlkxpeIZSuJflUsdY9H-"/>
+<div class="absolute inset-0 pointer-events-none flex flex-col items-center justify-center">
+<svg class="w-full h-full opacity-90" viewbox="0 0 400 800" xmlns="http://www.w3.org/2000/svg">
+<path class="drop-shadow-lg" d="M 200 800 L 200 600 L 150 450 L 300 250 L 280 100" fill="none" stroke="#003178" stroke-linecap="round" stroke-linejoin="round" stroke-width="12"></path>
+<circle cx="280" cy="100" fill="#1b6d24" r="8"></circle>
+</svg>
+</div>
+<div class="absolute top-0 left-0 w-full p-4 lg:p-6 z-30">
+<div class="max-w-2xl mx-auto nav-gradient rounded-xl shadow-2xl p-6 flex items-center gap-6">
+<div class="flex-shrink-0 bg-white/10 p-4 rounded-lg">
+<span class="material-symbols-outlined text-on-primary text-6xl" style="font-variation-settings: 'FILL' 1;">turn_right</span>
+</div>
+<div class="flex-grow">
+<div class="flex justify-between items-baseline">
+<span class="text-white/80 text-sm font-label tracking-widest uppercase mb-1">In 450 meters</span>
+<span class="text-white text-3xl font-headline font-extrabold tracking-tighter">04:12</span>
+</div>
+<h1 class="text-on-primary text-4xl lg:text-5xl font-headline font-black tracking-tighter leading-none">
+                        Pine Street
+                    </h1>
+</div>
+</div>
+</div>
+<div class="absolute top-44 lg:top-48 left-1/2 -translate-x-1/2 w-full max-w-sm px-4 z-20">
+<div class="glass-panel border-l-4 border-secondary p-4 rounded-xl flex items-center justify-between shadow-lg">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">local_parking</span>
+<p class="text-on-surface font-semibold text-sm">Better spot found nearby!</p>
+</div>
+<button class="bg-secondary text-white px-3 py-1.5 rounded-lg text-xs font-bold uppercase tracking-wider active:scale-95 transition-transform">
+                    Reroute
+                </button>
+</div>
+</div>
+<div class="absolute bottom-8 left-1/2 -translate-x-1/2 w-full max-w-lg px-6 flex gap-4 z-40">
+<div class="flex-1 bg-surface-container-lowest rounded-xl p-4 shadow-xl flex items-center justify-around">
+<div class="text-center">
+<span class="block text-outline text-[10px] font-bold uppercase tracking-widest">Arrival</span>
+<span class="block text-on-surface font-headline font-bold text-xl">14:52</span>
+</div>
+<div class="w-px h-8 bg-surface-container-high"></div>
+<div class="text-center">
+<span class="block text-outline text-[10px] font-bold uppercase tracking-widest">Distance</span>
+<span class="block text-on-surface font-headline font-bold text-xl">2.4 km</span>
+</div>
+</div>
+<button class="bg-error text-on-error w-16 h-16 rounded-xl flex items-center justify-center shadow-xl active:scale-90 transition-transform">
+<span class="material-symbols-outlined text-3xl">close</span>
+</button>
+</div>
+<div class="absolute right-6 top-1/2 -translate-y-1/2 flex flex-col gap-3 z-20">
+<button class="bg-white/90 backdrop-blur w-12 h-12 rounded-lg shadow-lg flex items-center justify-center active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-on-surface">add</span>
+</button>
+<button class="bg-white/90 backdrop-blur w-12 h-12 rounded-lg shadow-lg flex items-center justify-center active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-on-surface">remove</span>
+</button>
+<button class="bg-primary text-on-primary w-12 h-12 rounded-lg shadow-lg flex items-center justify-center active:scale-95 transition-transform mt-4">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">explore</span>
+</button>
+</div>
+</div>
+</body></html>
